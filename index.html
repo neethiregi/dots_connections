@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Hand-Gesture Shape Filter</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <video id="video" playsinline muted autoplay></video>
+    <canvas id="canvas"></canvas>
+
+    <header id="hud-top">
+      <div id="dots-pill">
+        <span id="dot-count">0</span>
+      </div>
+    </header>
+
+    <div id="status" class="hidden"></div>
+
+    <div id="overlay">
+      <div class="overlay-card overlay-card--minimal">
+        <button id="start-btn" type="button">Start</button>
+      </div>
+    </div>
+
+    <script type="module" src="src/main.js"></script>
+  </body>
+</html>
